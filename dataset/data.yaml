@@ -1,0 +1,25 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['HSIL', 'Koilocytes', 'LSIL', 'Normal']
+
+roboflow:
+  workspace: hi-mxm8r
+  project: pap-fhtea
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/hi-mxm8r/pap-fhtea/dataset/1
+
+degree : 0.5
+shear : 0.3
+translate : 0.2
+scale : 0.2
+perspective : 0.2
+mosaic : 0.4
+mixup : 0.3
+capy_paste : 0.3
+
+flipup : 0.5
+fliplr : 0.5
